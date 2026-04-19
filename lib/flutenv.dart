@@ -117,7 +117,8 @@ Future<int> runInit({String? directory}) async {
   if (pubspecFile.existsSync()) {
     final pubspecContent = pubspecFile.readAsStringSync();
     // Look for .env listed as an asset (handles various whitespace/quotes)
-    final assetPattern = RegExp(r'''^\s*-\s+['"]?\.env['"]?\s*$''', multiLine: true);
+    final assetPattern =
+        RegExp(r'''^\s*-\s+['"]?\.env['"]?\s*$''', multiLine: true);
 
     if (assetPattern.hasMatch(pubspecContent)) {
       stderr.writeln(
@@ -127,7 +128,8 @@ Future<int> runInit({String? directory}) async {
       );
       hasIssues = true;
     } else {
-      stdout.writeln('✅ pubspec.yaml looks clean — .env is not listed as an asset');
+      stdout.writeln(
+          '✅ pubspec.yaml looks clean — .env is not listed as an asset');
     }
   } else {
     stdout.writeln('ℹ️  No pubspec.yaml found — skipping asset check');
@@ -205,7 +207,8 @@ Future<int> runFlutenv(List<String> args) async {
   final flutterArgs = [...args, ...filteredDefines];
 
   if (env != null && env.isNotEmpty) {
-    final injected = env.keys.where((k) => !alreadyDefined.contains(k)).toList();
+    final injected =
+        env.keys.where((k) => !alreadyDefined.contains(k)).toList();
     if (injected.isNotEmpty) {
       stderr.writeln('[flutenv] Injecting keys: ${injected.join(', ')}');
     }
