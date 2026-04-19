@@ -1,8 +1,8 @@
 # Compiled-tooling
-.dart_tool/
+.dart_tool
 .packages
-.pub-cache/
-.pub/
+.pub-cache
+.pub
 
 # Build artifacts
 build/
