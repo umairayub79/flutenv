@@ -1,0 +1,23 @@
+name: flutenv
+description: A secure Flutter CLI companion that auto-injects .env variables as --dart-define arguments — keeping your secrets out of your APK.
+version: 1.0.0
+repository: https://github.com/umairayub79/flutenv
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  args: ^2.5.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
+
+topics:
+  - flutter
+  - cli
+  - environment-variables
+  - security
+  - dot-env
+
+executables:
+  flutenv: flutenv
